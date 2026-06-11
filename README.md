@@ -32,7 +32,6 @@ class PriyanN:
                                    "CTF Challenges"]
         self.certifications  = ["Honours Diploma in Computer Application (HDCA)",
                                 "Ethical Hacking Certification – NPTEL"]
-        self.fun_fact        = "I build network sniffers just for fun 🕵️"
 
     def motto(self):
         return "Hack to learn, learn to protect. 🛡️"
@@ -97,14 +96,6 @@ print(me.motto())
 
 <div align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=priyan250806&theme=tokyo-night&bg_color=0d1117&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true" alt="Activity Graph"/>
-</div>
-
----
-
-## 🏆 Trophy Wall
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=priyan250806&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=4" alt="Trophies"/>
 </div>
 
 ---
