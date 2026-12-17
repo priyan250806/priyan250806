@@ -23,15 +23,18 @@ class PriyanN:
         self.location        = "Chennai, Tamil Nadu, India"
         self.degree          = "B.E Computer Science & Engineering (Cyber Security)"
         self.college         = "SA Engineering College, Chennai (2024–2028)"
-        self.cgpa            = 7.96 / 10.0
+        self.cgpa            = 8.08 / 10.0
         self.stack           = ["Python", "Linux", "Kali Linux", "Wireshark",
-                                "HTML", "CSS", "Scapy", "Networking"]
+                                "HTML", "CSS", "Networking"]
         self.currently_learning = ["Advanced Penetration Testing",
                                    "Malware Analysis",
                                    "Cloud Security (AWS)",
                                    "CTF Challenges"]
         self.certifications  = ["Honours Diploma in Computer Application (HDCA)",
-                                "Ethical Hacking Certification – NPTEL"]
+                                "Ethical Hacking Certification – NPTEL",
+                                "Certificate of Merit, AI Hackathon – TCS iON (2026)",
+                                "Python for Data Science & AI (E-SDP) – MSME, CITD (2026)",
+                                "Cybersecurity Training – Elevance Skills (2026)"]
 
     def motto(self):
         return "Hack to learn, learn to protect. 🛡️"
@@ -57,7 +60,6 @@ print(me.motto())
 
 ![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white)
 ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
-![Scapy](https://img.shields.io/badge/Scapy-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Nmap](https://img.shields.io/badge/Nmap-004170?style=flat-square&logo=nmap&logoColor=white)
 ![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=flat-square&logo=metasploit&logoColor=white)
 
@@ -75,7 +77,7 @@ print(me.motto())
 
 <div align="center">
   <a href="https://github.com/priyan250806">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=priyan250806&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=70a5fd&icon_color=bf91f3&text_color=c9d1d9&border_radius=10"/>
+    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=priyan250806&show_icons=true&theme=tokyonight&hide_border=true&cache_seconds=1800&bg_color=0d1117&title_color=70a5fd&icon_color=bf91f3&text_color=c9d1d9&border_radius=10"/>
   </a>
   <a href="https://github.com/priyan250806">
     <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=priyan250806&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=70a5fd&text_color=c9d1d9&langs_count=8&border_radius=10"/>
@@ -95,7 +97,7 @@ print(me.motto())
 ## 📈 Activity Graph
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=priyan250806&theme=tokyo-night&bg_color=0d1117&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true" alt="Activity Graph"/>
+  <img src="https://activity-graph.vercel.app/graph?username=priyan250806&theme=tokyo-night&bg_color=0d1117&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true" alt="Activity Graph"/>
 </div>
 
 ---
@@ -114,6 +116,36 @@ print(me.motto())
 - 🏭 Strengthened understanding of enterprise-grade network architecture and security protocols
 
 </details>
+
+<details>
+<summary>🛡️ <strong>Cyber Security Intern — CodeAlpha</strong> &nbsp;|&nbsp; June 2026 &nbsp;|&nbsp; Virtual</summary>
+<br/>
+
+- 🔍 Strengthened skills in vulnerability assessment, network security, Linux and cybersecurity fundamentals through a one-month virtual internship
+- 🧪 Completed task-based modules covering real-world security concepts and hands-on labs
+
+</details>
+
+<details>
+<summary>📘 <strong>Cybersecurity Training &amp; Real-Time Project — Elevance Skills</strong> &nbsp;|&nbsp; June 2026 &nbsp;|&nbsp; Online</summary>
+<br/>
+
+- 💻 Completed online training in cybersecurity
+- 🌐 Completed real-time project training: Learn to Hack Real-Time Web Application
+
+</details>
+
+---
+
+## 📜 Certifications
+
+| Certificate | Issued by | Date |
+|:------------|:----------|:----:|
+| 🏆 Certificate of Merit, AI Hackathon | TCS iON | Oct 2026 |
+| 🐍 Python for Data Science & AI Applications (Entrepreneurship & Skill Development Programme) | MSME, Central Institute of Tool Design, Chennai | Jul–Sep 2026 |
+| 🔐 Cybersecurity Training + Project: Learn to Hack Real-Time Web Application | Elevance Skills | Jun 2026 |
+| 🎓 Ethical Hacking Certification | NPTEL | — |
+| 💻 Honours Diploma in Computer Application (HDCA) | — | — |
 
 ---
 
@@ -138,12 +170,11 @@ print(me.motto())
 
 | 🎖️ | Achievement | Details |
 |:---:|:------------|:--------|
-| 🎓 | **Ethical Hacking Certification** | NPTEL Certified — Ethical Hacking |
-| 💻 | **Honours Diploma in Computer Application** | HDCA Certified |
-| 🌐 | **Industry Internship** | Completed networking internship at Schwing Stetter India Pvt Ltd |
+| 🏆 | **AI Hackathon Merit** | Merit position, TCS iON AI Hackathon (Oct 2026) |
+| 🌐 | **Internships** | Networking at Schwing Stetter India · Cyber Security at CodeAlpha |
 | 🛡️ | **Cybersecurity Projects** | Built 4 security-focused tools: IDS, Network Sniffer, Phishing Awareness Platform, Audio Capture Tool |
-| 📚 | **Academic Excellence** | CGPA 7.96/10.0 — B.E CSE (Cyber Security), SA Engineering College |
-| 🏫 | **HSC Excellence** | 84.5% in HSC — Nav Bharath Vidyalaya Matric Hr Sec School (2024) |
+| 📚 | **Academic Record** | CGPA 8.08/10.0 — B.E CSE (Cyber Security), SA Engineering College |
+| 🏫 | **HSC** | 84.5% — Nav Bharath Vidyalaya Matric Hr Sec School (2024) |
 
 </div>
 
@@ -155,7 +186,7 @@ print(me.motto())
 
 | Degree | Institution | Year | Score |
 |:-------|:------------|:----:|:-----:|
-| 🎓 B.E Computer Science & Engineering (Cyber Security) | SA Engineering College, Chennai | 2024–2028 | CGPA: 7.96/10.0 |
+| 🎓 B.E Computer Science & Engineering (Cyber Security) | SA Engineering College, Chennai | 2024–2028 | CGPA: 8.08/10.0 |
 | 📘 HSC (Higher Secondary) | Nav Bharath Vidyalaya Matric Hr Sec School | 2024 | 84.5% |
 
 </div>
