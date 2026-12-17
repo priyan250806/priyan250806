@@ -144,8 +144,8 @@ print(me.motto())
 | 🏆 Certificate of Merit, AI Hackathon | TCS iON | Oct 2026 |
 | 🐍 Python for Data Science & AI Applications (Entrepreneurship & Skill Development Programme) | MSME, Central Institute of Tool Design, Chennai | Jul–Sep 2026 |
 | 🔐 Cybersecurity Training + Project: Learn to Hack Real-Time Web Application | Elevance Skills | Jun 2026 |
-| 🎓 Ethical Hacking Certification | NPTEL | — |
-| 💻 Honours Diploma in Computer Application (HDCA) | — | — |
+| 🎓 Ethical Hacking Certification | NPTEL | Jul-Oct 2025 |
+| 💻 Honours Diploma in Computer Application (HDCA) | CSC | Apr 2024-Apr 2025 |
 
 ---
 
