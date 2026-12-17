@@ -124,7 +124,7 @@ print(me.motto())
 | Project | Stack | Highlights |
 |:--------|:------|:-----------|
 | [🌐 **Phishing Awareness Website**](https://github.com/priyan250806) | `HTML` `CSS` `JavaScript` | Responsive phishing simulation platform · Interactive scenarios to help users recognize threats · Security communication best practices |
-| [🔍 **Advanced Network Sniffer**](https://github.com/priyan250806) | `Python` `Scapy` | Real-time packet capture & analysis · Deep packet inspection · Filter by IP, port & protocol |
+| [🔍 **Advanced Network Sniffer**](https://github.com/priyan250806) | `Python` | Real-time packet capture & analysis · Deep packet inspection · Filter by IP, port & protocol |
 | [🛡️ **Network Intrusion Detection System (IDS)**](https://github.com/priyan250806) | `Python` `Linux` | Rule-based IDS detecting port scans, DoS & ARP spoofing · Real-time alerting to admins · Defensive security hardened |
 | [🎙️ **Audio Capturing Web Tool**](https://github.com/priyan250806) | `HTML` `CSS` `JavaScript` | Browser-based audio capture · Permission handling & secure input management · Privacy-first secure data handling |
 
